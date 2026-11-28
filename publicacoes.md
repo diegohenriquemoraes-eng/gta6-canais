@@ -1462,3 +1462,11 @@
 - Item: short-1 — F214
 - Duração: 19.4s
 - Publicado em: 2026-11-28T11:00:08+00:00
+
+## a9gjfXX8O_Y — Lucia é a primeira protagonista mulher da série principal | GTA 6 curiosidades #shorts
+
+- URL: https://youtu.be/a9gjfXX8O_Y
+- Canal: Rumo a Vice City · GTA 6
+- Item: short-2 — F215
+- Duração: 19.3s
+- Publicado em: 2026-11-28T18:41:17+00:00

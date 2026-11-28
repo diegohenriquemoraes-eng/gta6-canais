@@ -1465,13 +1465,21 @@
           "video_id": "i56BGSVQ3lo",
           "titulo": "É a primeira dupla jogável da série | GTA 6 curiosidades #shorts",
           "em": "2026-11-28T11:00:08+00:00"
+        },
+        {
+          "pacote": "2026-11-28",
+          "item": "short-2",
+          "formato": "B",
+          "video_id": "a9gjfXX8O_Y",
+          "titulo": "Lucia é a primeira protagonista mulher da série principal | GTA 6 curiosidades #shorts",
+          "em": "2026-11-28T18:41:17+00:00"
         }
       ],
-      "ultimo_short": "2026-11-28T11:00:08+00:00",
+      "ultimo_short": "2026-11-28T18:41:17+00:00",
       "ultimo_longo": "2026-09-24T22:42:49+00:00",
       "shorts_dia": {
         "data": "2026-11-28",
-        "n": 1
+        "n": 2
       },
       "longos_dia": {
         "data": "2026-09-24",
