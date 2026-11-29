@@ -1470,3 +1470,11 @@
 - Item: short-2 — F215
 - Duração: 19.3s
 - Publicado em: 2026-11-28T18:41:17+00:00
+
+## fwOclZT9mIc — Treze idiomas, e o português está na lista | GTA 6 curiosidades #shorts
+
+- URL: https://youtu.be/fwOclZT9mIc
+- Canal: Rumo a Vice City · GTA 6
+- Item: short-1 — F008
+- Duração: 20.0s
+- Publicado em: 2026-11-29T17:15:21+00:00
