@@ -4879,12 +4879,19 @@
           "url": null,
           "estado": "publishing",
           "em": "2026-11-28T11:00:08+00:00"
+        },
+        {
+          "cartao": "2026-11-17-c1",
+          "post_id": "6b0b6cc4b8a0c9f4faf06cc7",
+          "url": null,
+          "estado": "publishing",
+          "em": "2026-11-29T00:07:32+00:00"
         }
       ],
-      "ultimo": "2026-11-28T11:00:08+00:00",
+      "ultimo": "2026-11-29T00:07:32+00:00",
       "dia": {
-        "data": "2026-11-28",
-        "n": 3
+        "data": "2026-11-29",
+        "n": 1
       },
       "story_dia": {
         "data": "",
