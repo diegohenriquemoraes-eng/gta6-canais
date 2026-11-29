@@ -1478,3 +1478,11 @@
 - Item: short-1 — F008
 - Duração: 20.0s
 - Publicado em: 2026-11-29T17:15:21+00:00
+
+## L7J_1A0y3VU — 93 milhões de views em um dia | GTA 6 curiosidades #shorts
+
+- URL: https://youtu.be/L7J_1A0y3VU
+- Canal: Rumo a Vice City · GTA 6
+- Item: short-2 — F011
+- Duração: 20.7s
+- Publicado em: 2026-11-29T23:35:48+00:00
