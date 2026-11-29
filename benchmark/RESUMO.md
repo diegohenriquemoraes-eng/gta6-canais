@@ -63,18 +63,20 @@ Gerado por `produzir/ranquear_perfil.py --resumo`. **Nada aqui foi baixado para 
 - 0-10 s: 30 itens, mediana 4,706
 - mais visto: 15,900 — “”
 
-## yt · gta 6 (2026-11-22, 50 itens)
+## yt · gta 6 (2026-11-29, 50 itens)
 
-- mediana de views: 5,334,164
-- 10-20 s: 2 itens, mediana 5,748,084
-- 30-60 s: 3 itens, mediana 5,845,624
-- 60-∞ s: 45 itens, mediana 4,685,120
-- mais visto: 68,962,685 — “🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!”
+- mediana de views: 13,567,820
+- 0-10 s: 2 itens, mediana 9,906,610
+- 10-20 s: 6 itens, mediana 16,831,140
+- 20-30 s: 2 itens, mediana 14,076,600
+- 30-60 s: 8 itens, mediana 14,161,796
+- 60-∞ s: 32 itens, mediana 12,452,721
+- mais visto: 80,141,620 — “I Survived 100 Hours In GTA 6”
 
-## yt · UCUJdsMoY_H4hLlvckVjCcEg (2026-11-22, 50 itens)
+## yt · UCUJdsMoY_H4hLlvckVjCcEg (2026-11-29, 50 itens)
 
-- mediana de views: 73
-- 10-20 s: 38 itens, mediana 71
-- 20-30 s: 12 itens, mediana 80
-- mais visto: 360 — “Dá para espiar pela janela | GTA 6 curiosidades #shorts”
+- mediana de views: 62
+- 10-20 s: 36 itens, mediana 66
+- 20-30 s: 14 itens, mediana 56
+- mais visto: 361 — “Dá para espiar pela janela | GTA 6 curiosidades #shorts”
 
