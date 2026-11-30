@@ -1494,3 +1494,11 @@
 - Item: short-1 — F012
 - Duração: 18.1s
 - Publicado em: 2026-11-30T10:07:28+00:00
+
+## oGqUv4ne-8c — O trailer começa numa prisão | GTA 6 curiosidades #shorts
+
+- URL: https://youtu.be/oGqUv4ne-8c
+- Canal: Rumo a Vice City · GTA 6
+- Item: short-2 — F013
+- Duração: 17.2s
+- Publicado em: 2026-11-30T16:20:03+00:00

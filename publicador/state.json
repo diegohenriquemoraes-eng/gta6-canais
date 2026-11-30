@@ -1497,13 +1497,21 @@
           "video_id": "3q805y6CjXg",
           "titulo": "A música do trailer é uma declaração | GTA 6 curiosidades #shorts",
           "em": "2026-11-30T10:07:28+00:00"
+        },
+        {
+          "pacote": "2026-11-30",
+          "item": "short-2",
+          "formato": "B",
+          "video_id": "oGqUv4ne-8c",
+          "titulo": "O trailer começa numa prisão | GTA 6 curiosidades #shorts",
+          "em": "2026-11-30T16:20:03+00:00"
         }
       ],
-      "ultimo_short": "2026-11-30T10:07:28+00:00",
+      "ultimo_short": "2026-11-30T16:20:03+00:00",
       "ultimo_longo": "2026-09-24T22:42:49+00:00",
       "shorts_dia": {
         "data": "2026-11-30",
-        "n": 1
+        "n": 2
       },
       "longos_dia": {
         "data": "2026-09-24",
