@@ -1489,13 +1489,21 @@
           "video_id": "L7J_1A0y3VU",
           "titulo": "93 milhões de views em um dia | GTA 6 curiosidades #shorts",
           "em": "2026-11-29T23:35:48+00:00"
+        },
+        {
+          "pacote": "2026-11-30",
+          "item": "short-1",
+          "formato": "B",
+          "video_id": "3q805y6CjXg",
+          "titulo": "A música do trailer é uma declaração | GTA 6 curiosidades #shorts",
+          "em": "2026-11-30T10:07:28+00:00"
         }
       ],
-      "ultimo_short": "2026-11-29T23:35:48+00:00",
+      "ultimo_short": "2026-11-30T10:07:28+00:00",
       "ultimo_longo": "2026-09-24T22:42:49+00:00",
       "shorts_dia": {
-        "data": "2026-11-29",
-        "n": 2
+        "data": "2026-11-30",
+        "n": 1
       },
       "longos_dia": {
         "data": "2026-09-24",
@@ -4930,12 +4938,19 @@
           "url": null,
           "estado": "publishing",
           "em": "2026-11-30T04:40:25+00:00"
+        },
+        {
+          "cartao": "2026-11-18-c3",
+          "post_id": "6b0d4ae15bd65efe53a33c62",
+          "url": null,
+          "estado": "publishing",
+          "em": "2026-11-30T10:07:28+00:00"
         }
       ],
-      "ultimo": "2026-11-30T04:40:25+00:00",
+      "ultimo": "2026-11-30T10:07:28+00:00",
       "dia": {
         "data": "2026-11-30",
-        "n": 2
+        "n": 3
       },
       "story_dia": {
         "data": "",

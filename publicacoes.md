@@ -1486,3 +1486,11 @@
 - Item: short-2 — F011
 - Duração: 20.7s
 - Publicado em: 2026-11-29T23:35:48+00:00
+
+## 3q805y6CjXg — A música do trailer é uma declaração | GTA 6 curiosidades #shorts
+
+- URL: https://youtu.be/3q805y6CjXg
+- Canal: Rumo a Vice City · GTA 6
+- Item: short-1 — F012
+- Duração: 18.1s
+- Publicado em: 2026-11-30T10:07:28+00:00
