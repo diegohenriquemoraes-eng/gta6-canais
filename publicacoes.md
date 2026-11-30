@@ -1502,3 +1502,11 @@
 - Item: short-2 — F013
 - Duração: 17.2s
 - Publicado em: 2026-11-30T16:20:03+00:00
+
+## a_NBnCJ9GsI — Tem álbum oficial saindo no mesmo dia | GTA 6 curiosidades #shorts
+
+- URL: https://youtu.be/a_NBnCJ9GsI
+- Canal: Rumo a Vice City · GTA 6
+- Item: short-3 — F009
+- Duração: 21.0s
+- Publicado em: 2026-11-30T23:40:25+00:00
