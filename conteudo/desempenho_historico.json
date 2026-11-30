@@ -882,5 +882,18 @@
   "mediana_longo_2a7d": 0,
   "n_coorte": 13,
   "janela_dias": 30
+ },
+ {
+  "medido_em": "2026-11-30",
+  "canal": "Rumo a Vice City",
+  "inscritos": 13,
+  "views_totais": 19543,
+  "videos_publicados": 188,
+  "longos_publicados": 0,
+  "shorts_publicados": 75,
+  "mediana_short_2a7d": 16,
+  "mediana_longo_2a7d": 0,
+  "n_coorte": 12,
+  "janela_dias": 30
  }
 ]
