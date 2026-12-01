@@ -1,3 +1,7 @@
+> **⛔ ENCERRADO em 01/12/2026** a pedido do Diego. Os 7 workflows foram desligados e nada foi apagado.
+> O Publicar já falhava só no Instagram, porque o token da @rumoavicecity venceu em 21/11 e não foi renovado.
+> Religar = `gh workflow enable` em cada workflow e gerar um token novo na Meta (app 3300084843713046).
+
 # RETOMAR — gta6-canais
 
 ## O que é
