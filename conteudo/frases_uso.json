@@ -6,15 +6,15 @@
   "trailer2-018": "2026-12-01",
   "trailer2-014": "2026-12-01",
   "trailer2-013": "2026-12-02",
-  "trailer2-017": "2026-11-26",
+  "trailer2-017": "2026-12-03",
   "trailer2-011": "2026-12-02",
-  "trailer2-004": "2026-11-26",
+  "trailer2-004": "2026-12-03",
   "trailer2-010": "2026-12-02",
-  "trailer1-005": "2026-11-26",
+  "trailer1-005": "2026-12-03",
   "trailer2-012": "2026-11-14",
-  "galeria-jason-and-lucia-12": "2026-11-26",
+  "galeria-jason-and-lucia-12": "2026-12-03",
   "trailer1-004": "2026-11-27",
-  "galeria-vice-city-12": "2026-11-26",
+  "galeria-vice-city-12": "2026-12-03",
   "trailer1-002": "2026-11-28",
   "galeria-port-gellhorn-06": "2026-11-14",
   "trailer2-008": "2026-11-27",
@@ -46,7 +46,7 @@
   "galeria-jason-and-lucia-07": "2026-12-02"
  },
  "frases": {
-  "Aqui a gente vive Vice City antes de todo mundo": "2026-12-02",
+  "Aqui a gente vive Vice City antes de todo mundo": "2026-12-03",
   "Mais {N} noites e o jogo é nosso": "2026-11-16",
   "O romance entre Jason e Lucia é opcional": "2026-12-02",
   "{N} dias para Vice City": "2026-11-17",
@@ -60,17 +60,18 @@
   "Contagem: {N} dias para 19 de novembro": "2026-11-15",
   "Pré-download em 12/11, jogo em 19/11, faltam {N}": "2026-11-16",
   "{N} dias e a espera de 13 anos acaba": "2026-11-01",
-  "Vice City ou Los Santos: qual é a melhor cidade?": "2026-12-02",
+  "Vice City ou Los Santos: qual é a melhor cidade?": "2026-12-03",
   "A polícia precisa de uma testemunha para te caçar": "2026-11-19",
-  "Jason ou Lucia: com quem você começa?": "2026-12-02",
+  "Jason ou Lucia: com quem você começa?": "2026-12-03",
   "Você encontrou a página que fala tudo sobre GTA 6": "2026-11-20",
   "Você vai comprar o controle de GTA 6?": "2026-11-29",
   "Você percebeu o que muda na polícia?": "2026-11-30",
   "Você tinha visto esse detalhe?": "2026-11-23",
   "Você lembra de Vice City em 2002?": "2026-12-01",
-  "Vice City é duas vezes o tamanho de Los Santos": "2026-11-26",
+  "Vice City é duas vezes o tamanho de Los Santos": "2026-12-03",
   "Tudo o que você precisa saber de GTA 6, todo dia": "2026-11-26",
-  "A página certa para quem está contando os dias": "2026-11-27"
+  "A página certa para quem está contando os dias": "2026-11-27",
+  "Se você espera GTA 6, este é o seu lugar": "2026-12-03"
  },
  "pares": [
   {
@@ -1872,6 +1873,31 @@
    "cena": "trailer2-010",
    "frase": "Rumo a Vice City: um post por vez",
    "em": "2026-12-02"
+  },
+  {
+   "cena": "trailer2-004",
+   "frase": "Aqui a gente vive Vice City antes de todo mundo",
+   "em": "2026-12-03"
+  },
+  {
+   "cena": "galeria-vice-city-12",
+   "frase": "Vice City ou Los Santos: qual é a melhor cidade?",
+   "em": "2026-12-03"
+  },
+  {
+   "cena": "trailer1-005",
+   "frase": "Vice City é duas vezes o tamanho de Los Santos",
+   "em": "2026-12-03"
+  },
+  {
+   "cena": "galeria-jason-and-lucia-12",
+   "frase": "Jason ou Lucia: com quem você começa?",
+   "em": "2026-12-03"
+  },
+  {
+   "cena": "trailer2-017",
+   "frase": "Se você espera GTA 6, este é o seu lugar",
+   "em": "2026-12-03"
   }
  ]
 }
