@@ -1510,3 +1510,11 @@
 - Item: short-3 — F009
 - Duração: 21.0s
 - Publicado em: 2026-11-30T23:40:25+00:00
+
+## BZ6_hTS1-38 — O segundo trailer quebrou todos os recordes | GTA 6 curiosidades #shorts
+
+- URL: https://youtu.be/BZ6_hTS1-38
+- Canal: Rumo a Vice City · GTA 6
+- Item: short-1 — F014
+- Duração: 21.4s
+- Publicado em: 2026-12-01T12:03:42+00:00

@@ -1513,13 +1513,21 @@
           "video_id": "a_NBnCJ9GsI",
           "titulo": "Tem álbum oficial saindo no mesmo dia | GTA 6 curiosidades #shorts",
           "em": "2026-11-30T23:40:25+00:00"
+        },
+        {
+          "pacote": "2026-12-01",
+          "item": "short-1",
+          "formato": "B",
+          "video_id": "BZ6_hTS1-38",
+          "titulo": "O segundo trailer quebrou todos os recordes | GTA 6 curiosidades #shorts",
+          "em": "2026-12-01T12:03:42+00:00"
         }
       ],
-      "ultimo_short": "2026-11-30T23:40:25+00:00",
+      "ultimo_short": "2026-12-01T12:03:42+00:00",
       "ultimo_longo": "2026-09-24T22:42:49+00:00",
       "shorts_dia": {
-        "data": "2026-11-30",
-        "n": 3
+        "data": "2026-12-01",
+        "n": 1
       },
       "longos_dia": {
         "data": "2026-09-24",
@@ -4968,12 +4976,19 @@
           "url": null,
           "estado": "publishing",
           "em": "2026-12-01T07:22:42+00:00"
+        },
+        {
+          "cartao": "2026-11-19-c2",
+          "post_id": "6b0eb7b1bcc182e8d7a545c6",
+          "url": null,
+          "estado": "publishing",
+          "em": "2026-12-01T12:04:00+00:00"
         }
       ],
-      "ultimo": "2026-12-01T07:22:42+00:00",
+      "ultimo": "2026-12-01T12:04:00+00:00",
       "dia": {
         "data": "2026-12-01",
-        "n": 1
+        "n": 2
       },
       "story_dia": {
         "data": "",
